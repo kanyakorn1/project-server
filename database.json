@@ -1,0 +1,230 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "lead@corpx.com",
+      "password": "123",
+      "role": "lead",
+      "name": "Commander Shepard"
+    },
+    {
+      "id": 2,
+      "username": "manager@corpx.com",
+      "password": "123",
+      "role": "manager",
+      "name": "Director Fury"
+    },
+    {
+      "id": 3,
+      "username": "pm@corpx.com",
+      "password": "123",
+      "role": "pm",
+      "name": "Agent Coulson"
+    },
+    {
+      "id": 4,
+      "username": "staff@corpx.com",
+      "password": "123",
+      "role": "staff",
+      "name": "Agent 47"
+    }
+  ],
+  "missions": [
+    {
+      "id": 1,
+      "title": "Operation: Cyber Shield",
+      "desc": "Secure the main server infrastructure against potential threats.",
+      "priority": "Critical",
+      "progress": 75,
+      "status": "active",
+      "staffCount": 4
+    },
+    {
+      "id": 2,
+      "title": "Project: Hydra",
+      "desc": "Deploy new scalable microservices architecture for client X.",
+      "priority": "High",
+      "progress": 40,
+      "status": "active",
+      "staffCount": 6
+    },
+    {
+      "id": 3,
+      "title": "Task Force: Omega",
+      "desc": "Internal audit of all legacy codebases and refactoring plan.",
+      "priority": "Normal",
+      "progress": 25,
+      "status": "active",
+      "staffCount": 3
+    },
+    {
+      "id": 4,
+      "title": "Deployment: Alpha",
+      "desc": "Rollout of the new V3.0 update to global production servers.",
+      "priority": "High",
+      "progress": 90,
+      "status": "review",
+      "staffCount": 5
+    },
+    {
+      "id": 5,
+      "title": "Protocol: Zero Trust",
+      "desc": "Implement zero trust security model across all endpoints.",
+      "priority": "Critical",
+      "progress": 10,
+      "status": "planning",
+      "staffCount": 8
+    },
+    {
+      "id": 1770258504606,
+      "title": "hm",
+      "description": "lhgkl",
+      "deadline": "2026-02-13",
+      "progress": 0,
+      "status": "planning",
+      "createdAt": "2026-02-05T02:28:24.606Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": 1001,
+      "title": "Budget Approval Q1",
+      "type": "budget",
+      "status": "returned",
+      "feedback": "Please clarify the IT equipment budget details.",
+      "date": "2026-02-04T10:00:00Z",
+      "missionId": 1
+    },
+    {
+      "id": 1002,
+      "title": "Staff Training Plan",
+      "type": "plan",
+      "status": "returned",
+      "feedback": "Adjust the timeline to avoid overlap with Q2 launch.",
+      "date": "2026-02-03T14:30:00Z",
+      "missionId": 2
+    },
+    {
+      "id": 101,
+      "type": "task",
+      "missionId": 1,
+      "title": "Task Completion: Firewall Rules Update",
+      "description": "Updated inbound/outbound rules for the main server. Tested with mock traffic.",
+      "link": "https://github.com/corpx/firewall-config/pull/42",
+      "status": "approved",
+      "date": "2026-02-01T10:00:00Z",
+      "submittedBy": "Somchai"
+    },
+    {
+      "id": 102,
+      "type": "issue",
+      "missionId": 2,
+      "title": "Blocker: DB Connection Timeout",
+      "description": "Experiencing high latency when connecting to the legacy database wrapper. Need assistance from DB Admin.",
+      "status": "pending",
+      "date": "2026-02-02T14:30:00Z",
+      "submittedBy": "Wipa"
+    },
+    {
+      "id": 103,
+      "type": "task",
+      "missionId": 4,
+      "title": "Task Completion: UI Components V3",
+      "description": "Completed the new button and input field components according to the design system specs.",
+      "link": "https://figma.com/file/xyz...",
+      "status": "submitted",
+      "date": "2026-02-03T09:15:00Z",
+      "submittedBy": "Mana"
+    }
+  ],
+  "team": [
+    {
+      "id": 1,
+      "name": "สมชาย รักงาน",
+      "code": "CX-1001",
+      "seed": "Somchai",
+      "dept": "IT",
+      "position": "System Engineer"
+    },
+    {
+      "id": 2,
+      "name": "หัวหน้า สมศักดิ์",
+      "code": "CX-3303",
+      "seed": "Somsak",
+      "dept": "IT",
+      "position": "Head of IT"
+    },
+    {
+      "id": 3,
+      "name": "วิภาดา พาเพลิน",
+      "code": "CX-1002",
+      "seed": "Wipa",
+      "dept": "Marketing",
+      "position": "Content Creator"
+    },
+    {
+      "id": 4,
+      "name": "เอกชัย ไฝ่รู้",
+      "code": "CX-1045",
+      "seed": "Ek",
+      "dept": "HR",
+      "position": "Recruiter"
+    },
+    {
+      "id": 5,
+      "name": "นารี มีสุข",
+      "code": "CX-2021",
+      "seed": "Nari",
+      "dept": "Marketing",
+      "position": "Marketing Manager"
+    },
+    {
+      "id": 6,
+      "name": "มานะ อดทน",
+      "code": "CX-5012",
+      "seed": "Mana",
+      "dept": "Design",
+      "position": "UX/UI Designer"
+    },
+    {
+      "id": 7,
+      "name": "ปิติ ยินดี",
+      "code": "CX-8801",
+      "seed": "Piti",
+      "dept": "Sales",
+      "position": "Sales Executive"
+    },
+    {
+      "id": 8,
+      "name": "ชูใจ สดใส",
+      "code": "CX-9002",
+      "seed": "Chujai",
+      "dept": "HR",
+      "position": "HR Manager"
+    },
+    {
+      "id": 9,
+      "name": "วีระ กล้าหาญ",
+      "code": "CX-3030",
+      "seed": "Weera",
+      "dept": "IT",
+      "position": "Network Admin"
+    },
+    {
+      "id": 10,
+      "name": "วันเพ็ญ สวยงาม",
+      "code": "CX-4040",
+      "seed": "Wanpen",
+      "dept": "Design",
+      "position": "Graphic Designer"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1770258504607,
+      "message": "New Mission Deployed: hm",
+      "targetRole": "pm",
+      "createdAt": "2026-02-05T02:28:24.606Z"
+    }
+  ]
+}
