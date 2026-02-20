@@ -14,22 +14,24 @@ exports.getStats = async (req, res) => {
         // In a real app, you'd aggregate work hours from reports.
         const timeTracked = 22;
 
-        // 4. กำลังพลรวม (Total Personnel) - Count team members
-        const totalPersonnel = await TeamMember.countDocuments();
+        // 4. กำลังพลรวม (Total Staff including heads)
+        // Using TeamMember as it's the official registry used in Team View
+        const totalStaff = await TeamMember.countDocuments();
 
-        // 5. งานด่วนวิกฤติ (Urgent/Critical Tasks) - Count missions with priority 'Critical'
+        // 5. งานด่วนวิกฤติ (Urgent/Critical Tasks)
         const pendingIssues = await Mission.countDocuments({ priority: 'Critical' });
+
+        const kpi = await calculateKPI(req.query.dept);
 
         res.json({
             activeMissions,
             completedMissions,
             timeTracked,
-            totalPersonnel,
-            totalPersonnel,
+            totalStaff,
+            efficiency: kpi,
             pendingIssues,
             totalSubTasks: await Mission.countDocuments({ type: 'task' }),
-            totalProjects: await Mission.countDocuments({ type: 'project' }),
-            kpiScore: await calculateKPI(req.query.dept) // New KPI Calculation
+            totalProjects: await Mission.countDocuments({ type: 'project' })
         });
     } catch (e) {
         res.status(500).json({ error: e.message });
